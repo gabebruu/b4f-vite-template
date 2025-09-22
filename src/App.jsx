@@ -1,19 +1,13 @@
 import { useState } from 'react'
 
-
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-       
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div className="min-h-screen flex items-center justify-center bg-purple-700">
+      <h1 className="text-8xl font-extrabold text-white">
+        BYTES<span className="text-teal-500">4</span>FUTURE
+      </h1>
+    </div>
+  );
 }
 
-export default App
+export default App;
